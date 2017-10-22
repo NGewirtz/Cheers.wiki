@@ -22,10 +22,20 @@
 | ibu  | integer  |  |
 | type | string | not null |
 | description | text | not null |
-| beer_url  | string  | not null |
+| img_url  | string  | not null |
 | created_at  | datetime  | not null |
 | updated_at  | datetime  | not null |
 * brewery_id references breweries
+
+# breweries
+
+| Column Name  | Data Type | Details |
+| ------------- | ------------- |--------- |
+| id  | integer  | not null, primary key |
+| name  | string  | not null |
+| location  | string  | not null |
+| img_url  | string  | not null |
+| description | text | not null |
 
 # checkins
 
