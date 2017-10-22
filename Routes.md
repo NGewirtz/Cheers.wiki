@@ -19,14 +19,15 @@
 
 * GET /api/beers - get all beers for beers index
 * GET /api/beers/:id - get beer for show page
+* Patch /api/beers/:id - update beer
 * POST /api/beers - make new beer
 * POST /api/beers/:id/wishlist_items - add beer to wishlist
-* DELETE /api/beers/:id/favorite - remove favorite beer from list
 
 ***
 
 * GET /api/breweries/:id - get brewery for show page
 * POST /api/breweries - make new brewery
+* Patch /api/breweries/:id - update brewery
 
 ***
 
