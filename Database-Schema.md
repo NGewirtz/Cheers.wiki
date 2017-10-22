@@ -27,6 +27,56 @@
 | updated_at  | datetime  | not null |
 * brewery_id references breweries
 
+# checkins
+
+| Column Name  | Data Type | Details |
+| ------------- | ------------- |--------- |
+| id  | integer  | not null, primary key |
+| beer_id  | integer  | not null, indexed, foreign key |
+| user_id  | integer  | not null, indexed, foreign key |
+| body | text | not null |
+| rating | integer | not null |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
+* user_id references users
+* beer_id references beers
+
+# comments
+
+| Column Name  | Data Type | Details |
+| ------------- | ------------- |--------- |
+| id  | integer  | not null, primary key |
+| checkin_id  | integer  | not null, indexed, foreign key |
+| user_id  | integer  | not null, indexed, foreign key |
+| body | text | not null |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
+* user_id references users
+* checkin_id references checkins
+
+# wishlist_items
+
+| Column Name  | Data Type | Details |
+| ------------- | ------------- |--------- |
+| id  | integer  | not null, primary key |
+| beer_id  | integer  | not null, indexed, foreign key |
+| user_id  | integer  | not null, indexed, foreign key |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
+* user_id references users
+* beer_id references beers
+
+# cheers
+
+| Column Name  | Data Type | Details |
+| ------------- | ------------- |--------- |
+| id  | integer  | not null, primary key |
+| checkin_id  | integer  | not null, indexed, foreign key |
+| user_id  | integer  | not null, indexed, foreign key |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
+* user_id references users
+* checkin_id references checkins
 
 
 
