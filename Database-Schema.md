@@ -38,6 +38,8 @@
 | location  | string  | not null |
 | img_url  | string  | not null |
 | description | text | not null |
+| created_at  | datetime  | not null |
+| updated_at  | datetime  | not null |
 
 # checkins
 
