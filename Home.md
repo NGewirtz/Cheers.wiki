@@ -1,7 +1,7 @@
 Welcome to the Cheers wiki!
-# Cheers! Proposal
+# Cheers Proposal
 
-[Live Website Cheers!](https://www.youtube.com/watch?v=oHg5SJYRHA0)
+[Live Cheers Website!](https://www.youtube.com/watch?v=oHg5SJYRHA0)
 
 * [Component Hierarchy](https://github.com/NGewirtz/Cheers/wiki/Component-Hierarchy)
 * [Database Schema](https://github.com/NGewirtz/Cheers/wiki/Database-Schema)
