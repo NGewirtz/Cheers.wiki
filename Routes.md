@@ -8,27 +8,31 @@
 
 ***
 
-GET /api/checkins - get all checkins for pub
-POST /api/checkins - make new checkin
-PATCH /api/checkins/:id - update checkin
-DELETE /api/checkins/:id - delete checkin
-POST /api/checkins/:id/comments - create new comment
-POST /api/checkins/:id/cheers - cheers a checkin
+* GET /api/checkins - get all checkins for pub
+* POST /api/checkins - make new checkin
+* PATCH /api/checkins/:id - update checkin
+* DELETE /api/checkins/:id - delete checkin
+* POST /api/checkins/:id/comments - create new comment
+* POST /api/checkins/:id/cheers - cheers a checkin
 
 ***
 
-GET /api/beers - get all beers for beers index
-GET /api/beers/:id - get beer for show page
-POST /api/beers - make new beer
-POST /api/beers/:id/wishlist - add beer to wishlist
-DELETE /api/beers/:id/favorite - remove favorite beer from list
+* GET /api/beers - get all beers for beers index
+* GET /api/beers/:id - get beer for show page
+* POST /api/beers - make new beer
+* POST /api/beers/:id/wishlist_items - add beer to wishlist
+* DELETE /api/beers/:id/favorite - remove favorite beer from list
 
-GET /api/breweries/:id - get brewery for show page
-POST /api/breweries - make new brewery
+***
 
-DELETE /api/comments/:id - delete comment
-DELETE /api/cheers/:id - remove a cheers
-DELETE /api/wishlist/:id - remove beer from wishlist
+* GET /api/breweries/:id - get brewery for show page
+* POST /api/breweries - make new brewery
+
+***
+
+* DELETE /api/comments/:id - delete comment
+* DELETE /api/cheers/:id - remove a cheers
+* DELETE /api/wishlist_items/:id - remove beer from wishlist
 
 ## Frontend Routes
 * /homepage
