@@ -25,7 +25,7 @@
 
 ### /beers/new /beer/:id/edit
 * BeerFormContainer
-** BeerForm
+* * BeerForm
 
 ### /bar
 * CheckinIndexContainer
