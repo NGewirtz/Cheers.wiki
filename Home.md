@@ -1,7 +1,7 @@
 Welcome to the Cheers wiki!
 # Cheers Proposal
 
-[Live Cheers Website!](https://cheers-the-app.herokuapp.com/#/)
+[Live Cheers Website!](http://cheers-the-app.herokuapp.com/#/)
 
 * [Component Hierarchy](https://github.com/NGewirtz/Cheers/wiki/Component-Hierarchy)
 * [Database Schema](https://github.com/NGewirtz/Cheers/wiki/Database-Schema)
